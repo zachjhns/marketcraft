@@ -1,0 +1,36 @@
+{
+  "name": "marketcraft",
+  "version": "0.1.0",
+  "private": false,
+  "description": "An open-source trainer for the market-making, estimation, sizing and mental-maths skills tested in quant trading interviews.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc -b",
+    "experiment:mm": "tsx experiments/mm-information.ts",
+    "deploy": "bash scripts/deploy.sh"
+  },
+  "dependencies": {
+    "katex": "^0.19.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.8",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  },
+  "author": "zachjhns",
+  "repository": "github:zachjhns/marketcraft",
+  "homepage": "https://zachjhns.github.io/marketcraft/"
+}
